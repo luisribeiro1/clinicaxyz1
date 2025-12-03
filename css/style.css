@@ -1,0 +1,442 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+/* CSS Reset */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins';
+    /* Font-web do Google Fonts */
+    /* background-image: url('../imagens/clinica.png');
+    background-repeat: repeat; */
+}
+
+h2 {
+    text-align: center;
+    /* centralizar o texto */
+    margin-top: 60px;
+    /* margem superior */
+}
+
+a {
+    text-decoration: none;
+    color: #405de6;
+}
+
+header {
+    background-color: #0e365f;
+    text-align: center;
+    /* alinhamento do texto */
+
+}
+
+main {
+    max-width: 1200px;
+    /* largura */
+    margin: 0px auto 0px auto;
+    /* centralizar a página */
+    padding: 40px 20px;
+}
+
+.destaque {
+    text-align: center;
+    margin-bottom: 50px;
+    /* background-color: #25d366; */
+    /* padding-bottom: 50px; */
+
+    p {
+        font-size: 1.2rem;
+        color: #555;
+    }
+}
+
+/* Grid principal na página index */
+.grid-home {
+    display: flex;      /* muda o padrão de bloco para flexível */
+    flex-wrap: wrap;    /* permite a "quebra de linha" */
+    gap: 20px;
+
+    /* Espaçamento entre cards */
+    * {
+        flex-basis: 250px;        /* Fixar a largura de cada coluna */
+        flex-grow: 1;           /* Permitir que ele expanda */
+        flex-shrink: 1;        /* Permitir que ele reduza */
+    }
+
+}
+
+.card {
+    background-color: white;    /* cor de fundo branco */
+    text-align: center;             /* Centralizar o texto */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);    /* sombra */
+    /* eixo horizontal vertical e raio */
+    padding-bottom: 15px;
+    border-radius: 12px;    /* cantos arredondados */
+    overflow: hidden;
+
+    /* ocultar as partes que excedem a borda */
+    img {
+        width: 100%;
+    }
+
+    p {
+        font-size: .95rem;
+        padding: 10px;
+    }
+
+
+
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    /* desloca -2px para cima */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilizar os botões sociais da página home */
+.social {
+    display: flex;
+    /* modo flexível */
+    justify-content: center;
+    /* flex-start, flex-end, center, space-between */
+    gap: 15px;
+    /* espaçamento entre os itens */
+    margin-top: 10px;
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        padding: 10px 15px;
+        color: #fff;
+        /* troca a cor do texto */
+        text-decoration: none;
+        /* altera a decoração do texto ou link */
+        border-radius: 8px;
+        /* arredondar os cantos */
+        font-weight: 500;
+        /* níveis de negrito */
+    }
+
+    a:hover {
+        transform: translateY(-2px);
+        /* desloca -2px para cima */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    a i {
+        /* formatar a tag "i" que está dentro de "a" */
+        margin-right: 8px;
+        font-size: 1.1rem;
+    }
+
+    a:nth-child(1) {
+        background-color: #3b5998;
+        /* Cor do Facebook */
+    }
+
+    a:nth-child(2) {
+        background-color: #ff0000;
+        /* Cor do youtube */
+    }
+
+    a:nth-child(3) {
+        background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+        /* Cor do instagram */
+    }
+
+    a:nth-child(4) {
+        background-color: #25d366;
+        /* Cor do whatsapp */
+    }
+
+    a:nth-child(5) {
+        background-color: #000;
+        /* Cor do tiktok */
+    }
+}
+
+.voltar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #f1f1f1;
+    padding: 30px;
+    text-align: center;
+    margin-top: 60px;
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 400px;
+}
+
+.grid-clinica {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    * {
+        flex-grow: 1;
+        /* aumentar o tamanho, se necessário */
+        flex-shrink: 1;
+        /* diminuir o tamanho, se necessário */
+        flex-basis: 250px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    h2 {
+        text-align: start;
+        margin-top: 0px;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1rem;
+        line-height: 150%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Formatação da tabela */
+
+.tabela1,
+.tabela2,
+.tabela3 {
+    border-collapse: collapse;
+    /* Tirar o espaçamento padrão entre as células */
+    width: 100%;
+    /* largura máxima */
+    margin-top: 20px;
+}
+.tabela-responsiva{
+    overflow-x: auto;
+}
+
+.tabela1 th {
+    background-color: #aaa;
+    border: 2px solid #aaa;
+    padding: 8px;
+    text-align: start;
+    /* alinhamento à esquerda */
+}
+
+.tabela1 td {
+    border: 2px solid #ccc;
+    padding: 8px;
+}
+
+/* Alinha a coluna de preço, do cabeçalho e corpo á direita */
+.tabela1 th:nth-child(3),
+.tabela1 td:nth-child(3) {
+    text-align: end;
+}
+
+/* Alinha a coluna de prazo, do cabeçalho e corpo ao centro */
+.tabela1 th:nth-child(4),
+.tabela1 td:nth-child(4) {
+    text-align: center;
+}
+
+/* formatação específica para a tabela 2 */
+.tabela2 th {
+    text-align: start;
+    border-bottom: 3px solid #aaa;
+    padding: 8px
+}
+
+.tabela2 td {
+    border-bottom: 1px solid #ccc;
+    padding: 8px;
+}
+
+.tabela2 th:nth-child(3),
+.tabela2 td:nth-child(3) {
+    text-align: end;
+}
+
+.tabela2 th:nth-child(4),
+.tabela2 td:nth-child(4) {
+    text-align: center;
+}
+
+.tabela3 th {
+    text-align: start;
+    background-color: #aaa;
+}
+
+.tabela3 th,
+.tabela3 td {
+    padding: 8px;
+}
+
+.tabela3 tr:nth-child(even) {
+    /* even = par, odd = ímpar */
+    background-color: #ccc;
+}
+
+
+.grid-convenios {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    /* espaçamento entre os itens */
+    div {
+        flex-basis: 17%;
+        flex-grow: 1;
+        flex-shrink: 1;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+        font-weight: normal;
+        /* tirar o negrito do texto */
+    }
+
+    i {
+        font-size: 4rem;
+        color: #293f5f;
+        margin-top: 20px;
+    }
+}
+
+/* formatação galeria de fotos */
+.galeria-destaque {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0px 10px;
+    /* top:30 direita:0 bottom:10 e left:0 */
+    background-color: #333;
+
+    img {
+        width: 60%;
+    }
+}
+
+.galeria-miniaturas {
+    display: flex;
+    justify-content: space-between;
+
+    img {
+        width: 105px;
+    }
+
+    img:hover {
+        cursor: pointer;
+        /* altera o cursor */
+    }
+}
+
+.videos {
+    text-align: center;
+
+    video {
+        width: 60%;
+        height: auto;
+    }
+}
+
+.contato {
+    display: flex;
+    gap: 1.5rem;
+
+    div {
+        flex-basis: 40%;
+        flex-grow: 1;
+        flex-shrink: 1;
+    }
+
+    iframe {
+        width: 100%;
+        border-radius: 10px;
+    }
+}
+
+label {
+    display: block;
+    text-transform: uppercase;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+input[type=text],
+input[type=email],
+input[type=date],
+input[type=time],
+textarea {
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+select {
+    padding: 8px;
+    border-radius: 5px;
+}
+
+input[type=submit] {
+    background-color: #3b5998;
+    color: #fff;
+    padding: 10px 30px;
+    border-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.agendamento{
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    .form-group{
+        display: flex;
+        justify-content: space-between;
+    }
+    input[type=date],
+    input[type=time]{
+        padding: 8px;
+    }
+    input[type=submit]{
+        margin-top: 30px;
+    }
+}
+
+/* Media queries */
+
+/* @media screen and (max-width: 800px){
+    header{
+        background-color: yellow;
+    }
+}
+@media screen and (max-width: 600px){
+    header{
+        background-color: red;
+    }
+} */
+
+@media screen and (max-width: 768px){
+    .grid-home, .grid-clinica, .grid-especialidades, .grid-convenios, .contato, .social{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card, iframe, video{
+        width: 100%;
+    }
+    .social a{
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
